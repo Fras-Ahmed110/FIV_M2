@@ -1,0 +1,243 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+}
+
+body {
+  background-image: url('back.1.jpeg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  min-height: 200vh;
+}
+
+.page {
+  min-height: 200vh;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+.hero {
+  padding: 48px 24px;
+}
+
+.content {
+  padding: 24px;
+  max-width: 900px;
+  line-height: 1.8;
+  margin-top: 100px; /* ينزل كل المحتوى مرة واحدة */
+}
+
+h1 {
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.text1 {
+  font-size: 20px;
+  color: white;
+  margin-top: 45px;
+}
+
+.btn {
+display: inline-block;
+  background-color: midnightblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 15px;
+  margin-top: 10px;
+}
+.btn:hover{
+  background-color: red;
+}
+h2 {
+  color: blueviolet;
+  font-size: x-large;
+}
+
+.content p {
+  font-size: x-large;
+  color: red;
+  font-weight: bold;
+}
+
+
+.download-container {
+  color: white;
+  text-align: right;
+  margin-right: 70px;
+  margin-top: -390px;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn1 {
+  display: inline-block;
+  background-color: midnightblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+.btn1:hover{
+ background-color: red;
+}
+
+.download-container img {
+  display: block;
+  margin: 10px auto;
+  width: 200px;
+  
+}
+
+
+
+@media (max-width: 600px) {
+  .content {
+    padding: 12px;
+    margin-top: 50px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+ 
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+  }
+
+  h2, .content p {
+    font-size: 18px;
+    text-align: center;
+  }
+}
+
+.text9{
+ font-size: 20px;
+  color: black;
+  
+}
+
+
+
+.my-btn0 {
+  display: inline-block;
+  background-color: midnightblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.my-btn0:hover {
+  background-color: red; /* لون عند الوقوف */
+  transform: scale(1.05); /* تكبير بسيط */
+}
+
+
+
+li{
+  color: red;
+  font-size: 20px;
+}   
+
+
+
+/* كود الموبايل */
+@media (max-width: 600px) {
+  body {
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* العنوان */
+  h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  /* كل الصور في النص */
+  img {
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+  }
+
+  /* النصوص */
+  p {
+    font-size: 16px !important;
+    text-align: center;
+    margin: 10px auto;
+  }
+
+  /* أزرار كبيرة في النص */
+  .btn,
+  .btn1,
+  .my-btn0 {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    font-size: 16px;
+    padding: 12px;
+    text-align: center;
+  }
+
+  /* صندوق تحميل Fivem */
+  .download-container {
+    text-align: center;
+    margin: 20px auto;
+    font-size: 16px;
+  }
+
+  /* حجم أصغر لصورة Fivem */
+  .download-container img {
+    width: 150px;
+  }
+
+  /* النص To Download GTAV */
+  .text1 {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+  /* قائمة الوظائف */
+  ul {
+    padding: 0;
+    text-align: center;
+  }
+
+  ul li {
+    list-style: none;
+    margin: 5px 0;
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+
+
+
